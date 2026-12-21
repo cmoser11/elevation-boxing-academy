@@ -70,9 +70,10 @@
     );
   }
 
-  /* Gear nav points at the standalone gear site once SITE.gearUrl is set. */
+  /* The nav item for gear.html goes straight to the online store when
+     SITE.shopUrl is set. */
   function navHref(item) {
-    if (item.label === "Gear" && S.gearUrl) return S.gearUrl;
+    if (item.href === "gear.html" && S.shopUrl) return S.shopUrl;
     return item.href;
   }
 

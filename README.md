@@ -23,8 +23,9 @@ site is deliberately not search-indexed yet.
 
 See [`site/README.md`](site/README.md) for the pre-launch checklist.
 
-## Planned
+## Online store
 
-A standalone site for Elevation Boxing Equipment, which makes custom gym equipment.
-`site/gear.html` is a placeholder that will point at it. Set `gearUrl` in
-`site/data/site-config.js` once that site exists.
+The online store for gloves, wraps and Academy merch is live in Stripe test mode at
+https://elevation-store.vercel.app. Its code is in a separate repo, `cmoser11/elevation-store`.
+The Shop nav item opens it, via `shopUrl` in `site/data/site-config.js`, and
+`site/gear.html` links to it too. It won't take real payments until Stripe live mode is set up.

@@ -36,16 +36,16 @@ window.SITE = {
     },
   },
 
-  /* Elevation Boxing Equipment gets its own separate website later.
-     Set this to that URL and the Gear nav item and page button will both point
-     at it. Leave it null and the page stays a "coming soon". */
-  gearUrl: null,
+  /* The online store for gloves, wraps and Academy merch (a separate site).
+     The Shop nav item goes here. gear.html links to the same address, so
+     change both if it moves. Set this to null and the nav opens gear.html. */
+  shopUrl: "https://elevation-store.vercel.app",
 
   nav: [
     { label: "Home",     href: "index.html"    },
     { label: "Schedule", href: "schedule.html" },
     { label: "Gallery",  href: "gallery.html"  },
     { label: "About",    href: "about.html"    },
-    { label: "Gear",     href: "gear.html"     },
+    { label: "Shop",     href: "gear.html"     },
   ],
 };

@@ -22,7 +22,7 @@ browser, and you are done. You never need to touch the HTML.
 
 | File | What it controls |
 |---|---|
-| `data/site-config.js` | Gym name, address, phone, email, social links, nav, gear URL |
+| `data/site-config.js` | Gym name, address, phone, email, social links, nav, store URL |
 | `data/schedule.js` | Class times and membership pricing |
 | `data/gallery.js` | Which photos appear in the gallery, and their alt text |
 | `data/about.js` | All the About page prose. This is the one to write in. |
@@ -78,7 +78,7 @@ index.html      Home: hero, progression, schedule teaser, gallery strip, TikTok 
 schedule.html   Class times and membership pricing
 gallery.html    Photo grid with lightbox
 about.html      Reads data/about.js
-gear.html       Elevation Boxing Equipment placeholder
+gear.html       Shop page: links to the online store, plus custom equipment
 assets/css/     One stylesheet
 assets/js/      One script: header/footer injection, nav, lightbox, renderers
 data/           All editable content
@@ -89,11 +89,12 @@ drift apart across pages. Content files assign to `window` instead of being fetc
 because `fetch()` is blocked on `file://` and the site needs to work when you double-click
 it.
 
-## Gear site
+## Online store
 
-`gear.html` is a placeholder. Elevation Boxing Equipment is getting its own separate
-website. Once it exists, set `gearUrl` in `data/site-config.js` to that address, and the nav
-item and page button will both point at it. Nothing else needs changing.
+Gloves, wraps and merch are sold through a separate store at
+https://elevation-store.vercel.app (repo `cmoser11/elevation-store`). The Shop nav item opens it
+through `shopUrl` in `data/site-config.js`. `gear.html` links to the same address, so if the
+store moves (for example to its own domain), change both.
 
 ## Not done yet
 
