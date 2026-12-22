@@ -25,7 +25,7 @@ See [`site/README.md`](site/README.md) for the pre-launch checklist.
 
 ## Online store
 
-The online store for gloves, wraps and Academy merch is live in Stripe test mode at
+The online store for club merch (tees, hoodies, hats) is live in Stripe test mode at
 https://elevation-store.vercel.app. Its code is in a separate repo, `cmoser11/elevation-store`.
 The Shop nav item opens it, via `shopUrl` in `site/data/site-config.js`, and
 `site/gear.html` links to it too. It won't take real payments until Stripe live mode is set up.

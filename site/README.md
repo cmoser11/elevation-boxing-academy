@@ -78,7 +78,7 @@ index.html      Home: hero, progression, schedule teaser, gallery strip, TikTok 
 schedule.html   Class times and membership pricing
 gallery.html    Photo grid with lightbox
 about.html      Reads data/about.js
-gear.html       Shop page: links to the online store, plus custom equipment
+gear.html       Shop page: links to the online store (gear section hidden for now)
 assets/css/     One stylesheet
 assets/js/      One script: header/footer injection, nav, lightbox, renderers
 data/           All editable content
@@ -91,7 +91,7 @@ it.
 
 ## Online store
 
-Gloves, wraps and merch are sold through a separate store at
+Club merch is sold through a separate store at
 https://elevation-store.vercel.app (repo `cmoser11/elevation-store`). The Shop nav item opens it
 through `shopUrl` in `data/site-config.js`. `gear.html` links to the same address, so if the
 store moves (for example to its own domain), change both.

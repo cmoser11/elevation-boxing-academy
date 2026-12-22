@@ -36,7 +36,7 @@ window.SITE = {
     },
   },
 
-  /* The online store for gloves, wraps and Academy merch (a separate site).
+  /* The online store for club merch (a separate site).
      The Shop nav item goes here. gear.html links to the same address, so
      change both if it moves. Set this to null and the nav opens gear.html. */
   shopUrl: "https://elevation-store.vercel.app",
